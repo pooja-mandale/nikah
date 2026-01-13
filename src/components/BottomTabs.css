@@ -1,0 +1,15 @@
+.bottom-tabs {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #e6e2dc;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+.bottom-tabs a {
+  text-decoration: none;
+  color: #5a554e;
+  font-size: 14px;
+}
